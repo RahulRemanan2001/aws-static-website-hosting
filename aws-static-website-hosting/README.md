@@ -65,8 +65,8 @@ Origin Access Control (OAC) restricts access to the private S3 origin.
 
 ## Documentation
 
-See `docs/AWS-Project-Report.docx` for the original project report.
-All embedded images are preserved in `screenshots/extracted-from-word/` and grouped
+See `docs/-Hostinng site-CloudFront.docx` for the original project report.
+All embedded images are preserved in `screenshots/all screenshots/` and grouped
 by implementation stage in the other screenshot folders.
 
 ## Author
